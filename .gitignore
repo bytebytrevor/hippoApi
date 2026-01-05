@@ -1,0 +1,75 @@
+# =========================
+# Node / Express
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# =========================
+# Build output
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Coverage / Testing
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# MongoDB
+# =========================
+data/
+mongo-data/
+*.mongodb
+
+# =========================
+# Uploads / Temp files
+# =========================
+uploads/
+tmp/
+temp/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Docker
+# =========================
+.dockerignore
+
+# =========================
+# Optional: TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Optional: ESLint
+# =========================
+.eslintcache
